@@ -2,7 +2,8 @@
 
 <img src="https://github.com/user-attachments/assets/710daad0-e456-4198-9dc3-6506fd410e8d" alt="ComfyUI Z-Image Turbo OpenVINO Banner" width="100%"/>
 
-# ⚡ ComfyUI\_Z-Image\_turbo\_OPENVINO
+# ⚡ComfyUI-Qwen2.5-VL-7B-OPENVINO
+
 
 ### Text-to-Image at Blazing Speed — Powered by Intel OpenVINO
 
