@@ -26,9 +26,9 @@
 | 方案 | 解析度 | Steps | 時間 |
 |------|--------|-------|------|
 | 🐢 Z-Image Turbo GGUF Q2 | 512×512 | 7 | ~1500 秒 |
-| ⚡ **本節點 (OpenVINO)** | 512×512 | 7 | **~75 秒 (約快 20 倍！)** |
+| ⚡ **本節點 (OpenVINO)** | 512×512 | 7 | **90S 秒 (約快 20 倍！)** |
 
-> 💡 **模型作者（非本人）：** [hsuwill000 — Z-Image-Turbo-ov](https://huggingface.co/hsuwill000/Z-Image-Turbo-ov)
+> 💡 **模型作者（非本人）：** [(https://huggingface.co/helenai/Qwen2.5-VL-7B-Instruct-ov-int4)]
 
 ---
 
