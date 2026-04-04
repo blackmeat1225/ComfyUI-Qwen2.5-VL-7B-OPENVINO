@@ -43,7 +43,7 @@ cd /ComfyUI/custom_nodes/
 git clone https://github.com/blackmeat1225/ComfyUI_Z-Image_turbo_OPENVINO.git
 cd /ComfyUI/custom_nodes/ComfyUI_Z-Image_turbo_OPENVINO
 ```
-
+model_path=F:\ComfyUI\models\openvino\Qwen2.5-VL-7B-Instruct-ov-int4
 ### Step 2 — 安裝依賴 / Install requirements
 
 > ⚠️ **必須先執行 uninstall 步驟！**
