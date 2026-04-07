@@ -50,13 +50,8 @@ model_path=F:\ComfyUI\models\openvino\Qwen2.5-VL-7B-Instruct-ov-int4
 
 ```powershell
 python.exe -m pip install --upgrade pip
-pip3 uninstall -y optimum transformers optimum-intel diffusers
+pip install --upgrade openvino-genai pillow
 
-pip3 install git+https://github.com/huggingface/diffusers
-pip3 install git+https://github.com/openvino-dev-samples/optimum-intel.git@zimage
-pip3 install nncf
-pip3 install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
-pip3 install openvino==2025.4
 ```
 
 ---
