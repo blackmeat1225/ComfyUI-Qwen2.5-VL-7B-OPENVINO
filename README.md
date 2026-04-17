@@ -50,7 +50,7 @@ model_path=F:\ComfyUI\models\openvino\Qwen2.5-VL-7B-Instruct-ov-int4
 
 ```powershell
 python.exe -m pip install --upgrade pip
-pip install --upgrade openvino-genai pillow
+pip install openvino-genai pillow
 
 ```
 
